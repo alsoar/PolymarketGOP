@@ -1,0 +1,68 @@
+{
+  "Delta_GOP": {
+    "min": -0.431,
+    "mean": 0.01098338203067932,
+    "max": 0.07050000000000001,
+    "pct_negative": 35.244704163623084,
+    "worst_points": [
+      {
+        "time": "2025-09-18T19:00:00+00:00",
+        "value": -0.431
+      }
+    ]
+  },
+  "Delta_GOP_ET": {
+    "min": -0.5475000000000001,
+    "mean": -0.00935427319211105,
+    "max": 0.057499999999999996,
+    "pct_negative": 71.73119065010957,
+    "worst_points": [
+      {
+        "time": "2025-07-19T17:00:00+00:00",
+        "value": -0.5475000000000001
+      }
+    ]
+  },
+  "token_party_rep": "67109747366255871599717338045111308888043498275177238365560740200996017915657",
+  "strict_republicans_used": [
+    "JD Vance",
+    "Marco Rubio",
+    "Donald Trump",
+    "Ron DeSantis",
+    "Vivek Ramaswamy",
+    "Thomas Massie",
+    "Ivanka Trump",
+    "Glenn Youngkin",
+    "Donald Trump Jr.",
+    "Nikki Haley",
+    "Greg Abbott",
+    "Eric Trump",
+    "Tucker Carlson"
+  ],
+  "plus_set_used": [
+    "Elon Musk",
+    "Tulsi Gabbard"
+  ],
+  "missing_names": [],
+  "alias_matches": {},
+  "party_source": {
+    "type": "event",
+    "slug": "which-party-wins-2028-us-presidential-election"
+  },
+  "outright_source": {
+    "type": "event",
+    "slug": "presidential-election-winner-2028"
+  },
+  "history_start_ts": 1752261095,
+  "history_end_ts": 1772571536,
+  "fidelity_minutes": 60,
+  "plot_start": "2025-10-01T00:00:00+00:00",
+  "total_hourly_rows": 5642,
+  "common_hourly_rows": 5476,
+  "non_null_R_rows": 5476,
+  "non_null_B_GOP_rows": 5642,
+  "non_null_B_GOP_ET_rows": 5642,
+  "rows": 5642,
+  "time_start": "2025-07-11T20:00:00Z",
+  "time_end": "2026-03-03T21:00:00Z"
+}

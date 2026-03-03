@@ -1,0 +1,68 @@
+{
+  "token_party_dem": "49084048476353771153083262278964615095037480324537117350127265918750912547378",
+  "democrats_used": [
+    "Gavin Newsom",
+    "Alexandria Ocasio-Cortez",
+    "Kamala Harris",
+    "Josh Shapiro",
+    "Pete Buttigieg",
+    "Jon Ossoff",
+    "Andy Beshear",
+    "JB Pritzker",
+    "Gretchen Whitmer",
+    "Wes Moore",
+    "Michelle Obama",
+    "Ro Khanna",
+    "James Talarico",
+    "Zohran Mamdani",
+    "Tim Walz"
+  ],
+  "democrats_plus_used": [
+    "Gavin Newsom",
+    "Alexandria Ocasio-Cortez",
+    "Kamala Harris",
+    "Josh Shapiro",
+    "Pete Buttigieg",
+    "Jon Ossoff",
+    "Andy Beshear",
+    "JB Pritzker",
+    "Gretchen Whitmer",
+    "Wes Moore",
+    "Michelle Obama",
+    "Ro Khanna",
+    "James Talarico",
+    "Zohran Mamdani",
+    "Tim Walz",
+    "Dwayne 'The Rock' Johnson",
+    "Stephen Smith",
+    "Jamie Dimon",
+    "Kim Kardashian",
+    "LeBron James"
+  ],
+  "missing_names": [],
+  "missing_plus_names": [],
+  "alias_matches": {
+    "Dwayne \u2018The Rock\u2019 Johnson": "Dwayne 'The Rock' Johnson"
+  },
+  "party_source": {
+    "type": "event",
+    "slug": "which-party-wins-2028-us-presidential-election"
+  },
+  "winner_source": {
+    "type": "event",
+    "slug": "presidential-election-winner-2028"
+  },
+  "plot_start": "2025-10-01T00:00:00+00:00",
+  "history_start_ts": 1752261095,
+  "history_end_ts": 1772570939,
+  "rows": 5642,
+  "common_hourly_rows": 5476,
+  "time_start": "2025-07-11T20:00:00Z",
+  "time_end": "2026-03-03T21:00:00Z",
+  "delta_min": -0.8829999999999998,
+  "delta_mean": 0.10196557706355004,
+  "delta_max": 0.14800000000000002,
+  "delta_plus_min": -0.938,
+  "delta_plus_mean": 0.0557510956902849,
+  "delta_plus_max": 0.09749999999999998
+}
